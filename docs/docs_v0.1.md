@@ -54,3 +54,7 @@ seleccionando el archivo **.sln**, nos lleva al **Solution Explorer**, en el cua
 <p align="center">
   <img src="docs_v0.1/Arquitectura.png" alt="alt text">
 </p>
+
+### Siguiente version: Referencias y Dependencias
+
+[docs_v0.2](docs_v0.2.md)
