@@ -4,9 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Taller1.Application.Exceptions
+namespace Taller1.Domain.Exceptions;
+
+public class BusinessRuleException : Exception
 {
-    internal class BusinessRuleException
-    {
+    public BusinessRuleException(string message) : base(message) { 
+    
     }
 }
